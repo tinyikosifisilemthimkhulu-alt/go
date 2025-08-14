@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="c(it-%-Lx-fdXrY/D1Ib" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="_=.c83!7vDqSvGBtp4x:"><field name="LEDS">`
+        # . . . # 
+        . # . # . 
+        . . # . . 
+        . # . # . 
+        # . . . #
+        `</field><next><block type="break_keyword" id="c[A6k!R-s7{6~W$wF_!%"></block></next></block></statement></block></xml>
